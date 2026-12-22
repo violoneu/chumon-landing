@@ -221,8 +221,8 @@ export default function App({ page, lang }) {
                 <h3>Félix St-Pierre</h3>
                 <p>
                   {t(
-                    "J’ai fondé Chumon à Montréal par passion pour la restauration. Mes premiers projets sont partis de questions qu’on se posait en plein service. Comment prévenir un groupe que sa table est prête? Comment savoir ce que l’équipe précédente a déjà commandé?",
-                    "I started Chumon in Montreal because I love the restaurant business. My first projects began with questions that come up during a shift. How do we tell a party their table is ready? How do we know what the last shift already ordered?",
+                    "J’ai fondé Chumon à Montréal par passion pour la restauration. Mes premiers projets sont partis de problèmes qu’on vivait en plein service. Comment simplifier la gestion de la liste d’attente en plein rush? Comment dire aux clients combien de temps ils vont attendre, sans les obliger à rester devant le restaurant à −30 °C? Et en cuisine, comment permettre à chacun de vérifier sa partie de l’inventaire, sans avoir à fouiller dans une série de fichiers Excel et de feuilles de papier?",
+                    "I started Chumon in Montreal because I love the restaurant business. My first projects began with problems that come up during a shift. How can we make the waitlist easier to manage during a rush? How can we tell guests how long they’ll wait, without making them stand outside the restaurant at −30 °C? And in the kitchen, how can everyone check their own part of the inventory, without digging through a bunch of Excel files and paper sheets?",
                   )}
                 </p>
                 <p>
